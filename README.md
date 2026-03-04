@@ -1,5 +1,3 @@
-# 🚀 sashkaweb
-
 <div align="center">
 
 ### 💻 Backend • Automation • Data
