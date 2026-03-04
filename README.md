@@ -1,16 +1,29 @@
-## Hi there 👋
+# 🚀 sashkaweb
 
-<!--
-**sashkaweb/sashkaweb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+### 💻 Backend • Automation • Data
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=PHP+Developer;SQL+Architect;Python+Automation+Engineer" />
+
+</div>
+
+---
+
+## 🧠 About Me
+
+```php
+<?php
+
+class Developer {
+    public string $name = "sashkaweb";
+    public array $stack = ["PHP", "SQL", "Python"];
+    public string $focus = "Backend & Automation";
+    
+    public function build(): string {
+        return "Clean code. Smart logic. Efficient systems.";
+    }
+}
+
+$me = new Developer();
+echo $me->build();
